@@ -1,7 +1,7 @@
 {
   "repository": "pulsejet/memories",
-  "version": "11.1.4",
-  "tag": "v11.1.4",
-  "commit": "3ec040e55d2cfc8bd0e339c6338946d1513d15ae",
+  "version": "11.1.5",
+  "tag": "v11.1.5",
+  "commit": "cb8305e68f8a1b40746eda480dd739f9334c6975",
   "goVodVersion": "0.7.3"
 }
